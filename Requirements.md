@@ -20,4 +20,16 @@
 
 10.The system should send notifications to user after using the service.
 
+**Non-Functional Requirements:**
+
+1.The system should be compatible to all browsers.
+
+2.The system should respond to all screen sizes.
+
+3.Each request should be processed within 10 seconds.
+
+4.The site should load in 10 seconds when number of simultaneous users are greater than 1000.
+
+5.The system should be able to conform with TCRA guidelines and Tanzania’s cultures.
+
 
