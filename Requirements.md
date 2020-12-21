@@ -22,7 +22,7 @@
 
 **Non-Functional Requirements:**
 
-1.The system should be compatible to all browsers.
+1.The system should be compatible to  all browsers.
 
 2.The system should respond to all screen sizes.
 
